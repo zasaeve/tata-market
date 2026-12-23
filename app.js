@@ -4,7 +4,7 @@
  */
 "use strict";
 
-/* 依 11/26、11/27 進貨（成本表「支出明細」，市集-中央公園）定價：大致為單支進價 × 3，取 60／80／100／120／150／180 這幾個價位。
+/* 依 12/23 進貨（成本表「支出明細」，市集-水交社聖誕）定價：單支進價約 3～6 倍，取好找零的整數。
  * img: null 代表還沒有實拍照，頁面會顯示「實拍照準備中」的色塊。
  * 補照片：把照片放進 images/ 資料夾，再把 null 改成 "images/檔名.jpg"。 */
 const W = "#F7F5EE";
@@ -15,64 +15,54 @@ const FLOWERS = [
              { id: "p60", label: "60 元", swatch: "#D9CFB4", price: 60, img: null },
              { id: "p80", label: "80 元", swatch: "#C7B98F", price: 80, img: null }] },
   // 主花
+  { id: "eryngium", name: "薊花", en: "Eryngium", cat: "主花", meaning: "讚賞",
+    colors: [{ id: "std", label: "當日色", swatch: "#6F7FB0", price: 300, img: "images/eryngium.jpg" }] },          // 900/10支
+  { id: "tulip", name: "鬱金香", en: "Tulip", cat: "主花", meaning: "",
+    colors: [{ id: "std", label: "當日色", swatch: "#EFE3D0", price: 180, img: null }] },          // 500/10支，顏色待補
+  { id: "tweedia", name: "藍星花", en: "Tweedia", cat: "主花", meaning: "",
+    colors: [{ id: "blue", label: "藍", swatch: "#8FB4DE", price: 180, img: null }] },          // 500/10支
+  { id: "lisianthus", name: "桔梗", en: "Lisianthus", cat: "主花", meaning: "優美、希望",
+    colors: [{ id: "white", label: "白", swatch: W, price: 100, img: "images/lisianthus-white.jpg" },
+      { id: "pink", label: "粉", swatch: "#F2BFAE", price: 120, img: "images/lisianthus-mini.jpg" }] },          // 白 500/20支、粉 600/20支
   { id: "carnation", name: "大康乃馨", en: "Carnation", cat: "主花", meaning: "純真而深刻的愛",
     colors: [{ id: "std", label: "當日色", swatch: "#F3EED8", price: 80, img: "images/carnation.jpg" }] },          // 380/20支
-  /* 桔梗依花朵計價：每朵 40 元 */
-  { id: "lisianthus", name: "桔梗", en: "Lisianthus", cat: "主花", meaning: "優美、希望", unit: "花朵",
-    colors: [
-      { id: "white", label: "白", swatch: W, price: 40, img: "images/lisianthus-white.jpg" },          // 200/10支（11/26）、600/20支（11/27）
-      { id: "pink", label: "粉", swatch: "#F2BFAE", price: 40, img: "images/lisianthus-mini.jpg" },          // 280/10支（11/26）、700/20支（11/27）
-      { id: "purple", label: "紫", swatch: "#9C84D0", price: 40, img: "images/lisianthus-purple.jpg" },          // 360/20支（11/27）
-      { id: "lilac", label: "淺紫", swatch: "#B9A2DE", price: 40, img: "images/lisianthus-purple.jpg" }] },          // 200/10支（11/26）
-  { id: "calla", name: "海芋", en: "Calla Lily", cat: "主花", meaning: "華麗之美、清純",
-    colors: [{ id: "white", label: "白", swatch: "#F4F2E8", price: 100, img: "images/calla-white.jpg" }] },          // 300/10支
-  { id: "mum", name: "牡丹菊", en: "Chrysanthemum", cat: "主花", meaning: "高潔",
-    colors: [{ id: "orange", label: "橘", swatch: "#E98A3A", price: 180, img: "images/mum-orange.jpg" }] },          // 300/5支
-  { id: "pingpong", name: "白乒乓菊", en: "Ping Pong Mum", cat: "主花", meaning: "高潔、長壽、吉祥",
-    colors: [{ id: "white", label: "白", swatch: "#F4F1E4", price: 80, img: "images/pingpong-white.jpg" }] },          // 150/10支
-  { id: "gerbera", name: "小太陽", en: "Gerbera", cat: "主花", meaning: "希望、永遠向前、崇高之美",
-    colors: [
-      { id: "white", label: "白", swatch: W, price: 60, img: "images/gerbera-white.jpg" },          // 80/10支（11/26）、100/10支（11/27）
-      { id: "pink", label: "粉", swatch: "#F2B4C2", price: 60, img: "images/gerbera-pink.jpg" }] },          // 迷你太陽 100/10支
-  { id: "eryngium", name: "海膽紫薊", en: "Eryngium", cat: "主花", meaning: "讚賞",
-    colors: [{ id: "blue", label: "藍紫", swatch: "#6F7FB0", price: 180, img: "images/eryngium.jpg" }] },          // 200/5支
+  { id: "gerbera", name: "小太陽", en: "Mini Gerbera", cat: "主花", meaning: "希望、永遠向前、崇高之美",
+    colors: [{ id: "std", label: "當日色", swatch: "#F7F5EE", price: 60, img: "images/gerbera-white.jpg" }] },          // 300/20支
+  { id: "gerbera-daisy", name: "非洲菊", en: "Gerbera", cat: "主花", meaning: "希望、永遠向前",
+    colors: [{ id: "std", label: "當日色", swatch: "#F2B4C2", price: 35, img: "images/gerbera-pink.jpg" }] },          // 120/20支
+  // 玫瑰
+  { id: "redrose", name: "紅玫瑰", en: "Red Rose", cat: "玫瑰", meaning: "愛情、熱情",
+    colors: [{ id: "red", label: "紅", swatch: "#E27B80", price: 70, img: null }] },          // 300/20支
   // 配花・葉材
-  { id: "dianthus-green", name: "綠石竹", en: "Green Dianthus", cat: "配花", meaning: "愛、熱情、欣賞",
-    colors: [{ id: "green", label: "綠", swatch: "#9BC25A", price: 80, img: "images/dianthus-green.jpg" }] },          // 100/5支（11/26）、120/5支（11/27）
-  { id: "oncidium", name: "文心蘭", en: "Oncidium", cat: "配花", meaning: "愛與才能",
-    colors: [{ id: "yellow", label: "黃", swatch: "#EBD31A", price: 80, img: "images/oncidium.jpg" }] },          // 180/10支
-  { id: "limonium", name: "卡斯比亞", en: "Caspia", cat: "配花", meaning: "不變的心、不變的誓言、永不褪色的記憶",
-    colors: [{ id: "purple", label: "紫", swatch: "#A396D6", price: 80, img: "images/limonium.jpg" }] },          // 170/10支
-  { id: "gypsophila", name: "滿天星", en: "Baby's Breath", cat: "配花", meaning: "純潔、長久的愛",
-    colors: [{ id: "white", label: "白", swatch: W, price: 80, img: "images/gypsophila.jpg" }] },          // 小滿天星 230/10支（11/26）、滿天星 500/20支（11/27）
-  { id: "statice", name: "星辰花", en: "Statice", cat: "配花", meaning: "不變的心、永不褪色的記憶",
-    colors: [{ id: "white", label: "白", swatch: W, price: 100, img: "images/statice-white.jpg" },
-             { id: "pink", label: "粉", swatch: "#E7A8C4", price: 100, img: null }] },          // 200/5支
-  { id: "bletilla", name: "白芨", en: "Bletilla", cat: "配花", meaning: "",
-    colors: [{ id: "white", label: "白", swatch: "#F1EEF2", price: 100, img: "images/bletilla-white.jpg" }] },          // 200/5支
-  { id: "aster", name: "孔雀紫苑", en: "Aster", cat: "配花", meaning: "優雅、精緻、新的開始",
-    colors: [{ id: "std", label: "紫", swatch: "#B07CC9", price: 60, img: "images/aster.jpg" }] },          // 紫孔雀 100/20支
-  { id: "lepidium", name: "綠鈴草", en: "Lepidium", cat: "配花", meaning: "",
-    colors: [{ id: "green", label: "綠", swatch: "#9DBE6A", price: 60, img: "images/lepidium.jpg" }] },          // 120/20支
-  { id: "waxflower", name: "臘梅", en: "Waxflower", cat: "配花", meaning: "永恆的愛、幸福的婚姻",
-    colors: [{ id: "white", label: "白", swatch: "#F3E9EA", price: 80, img: "images/waxflower.jpg" }] },          // 250/5支
-  { id: "pittosporum", name: "小海桐", en: "Pittosporum", cat: "配花", meaning: "記住我、不要忘記我",
-    colors: [{ id: "green", label: "綠", swatch: "#7E9A4E", price: 150, img: "images/pittosporum.jpg" }] },          // 230/5支
   { id: "cedar", name: "雪松", en: "Cedar", cat: "配花", meaning: "",
-    colors: [{ id: "green", label: "綠", swatch: "#8FA58A", price: 180, img: "images/cedar.jpg" }] }          // 180/3支
+    colors: [{ id: "green", label: "綠", swatch: "#8FA58A", price: 200, img: "images/cedar.jpg" }] },          // 340/6支
+  { id: "statice", name: "星辰花", en: "Statice", cat: "配花", meaning: "不變的心、永不褪色的記憶",
+    colors: [{ id: "std", label: "當日色", swatch: "#F7F5EE", price: 150, img: "images/statice-white.jpg" }] },          // 200/5支
+  { id: "chamomile", name: "洋甘菊", en: "Chamomile", cat: "配花", meaning: "逆境中的力量、療癒你",
+    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 150, img: "images/chamomile.jpg" }] },          // 200/5支
+  { id: "gypsophila", name: "滿天星", en: "Baby's Breath", cat: "配花", meaning: "純潔、長久的愛",
+    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 100, img: "images/gypsophila.jpg" }] },          // 500/20支
+  { id: "silene", name: "小町草", en: "Silene", cat: "配花", meaning: "",
+    colors: [{ id: "std", label: "當日色", swatch: "#E9A9C0", price: 80, img: null }] },          // 400/20支
+  { id: "crystal", name: "水晶", en: "Crystal", cat: "配花", meaning: "",
+    colors: [{ id: "std", label: "當日色", swatch: "#E3E0EE", price: 80, img: null }] },          // 200/10支
+  { id: "limonium", name: "卡斯比亞", en: "Caspia", cat: "配花", meaning: "不變的心、不變的誓言、永不褪色的記憶",
+    colors: [{ id: "purple", label: "紫", swatch: "#A396D6", price: 50, img: "images/limonium.jpg" }] },          // 100/10支
+  { id: "greenery", name: "假葉", en: "Greenery", cat: "配花", meaning: "",
+    colors: [{ id: "green", label: "綠", swatch: "#7E9A4E", price: 50, img: null }] },          // 100/10支
+  { id: "solidago", name: "麒麟草", en: "Solidago", cat: "配花", meaning: "鼓勵、好運",
+    colors: [{ id: "yellow", label: "黃", swatch: "#E5C33B", price: 40, img: null }] },          // 75/10支
 ];
 
 /* 不是現場實拍的照片：頁面會在照片上標「示意圖」。
  * 有 url 的是 Wikimedia Commons 開放授權照片，頁尾會列出作者與授權；{} 是攤主提供的參考照。
  * 換成實拍照時，把這裡那一行刪掉即可。 */
 const REF = {
-  "images/lisianthus-purple.jpg": {},
-  "images/dianthus-green.jpg": {},
-  "images/calla-white.jpg": {},
-  "images/mum-orange.jpg": {},
+  "images/eryngium.jpg": {},
+  "images/carnation.jpg": {},
+  "images/gerbera-white.jpg": {},
+  "images/gerbera-pink.jpg": {},
   "images/statice-white.jpg": {},
-  "images/pittosporum.jpg": {},
-  "images/lepidium.jpg": {},
   "images/cedar.jpg": {},
 };
 
