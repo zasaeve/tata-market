@@ -324,18 +324,6 @@ function pauseOffscreen() {
   document.querySelectorAll(".hero, .ticker").forEach(n => io.observe(n));
 }
 
-function renderCredits() {
-  const box = document.getElementById("credits");
-  if (!box) return;
-  const items = [];
-  for (const f of FLOWERS) for (const c of f.colors) {
-    const r = REF[c.img];
-    if (r && r.url) items.push(el("li", {}, f.name + "：", el("a", { href: r.url, rel: "noopener noreferrer", text: r.by }), "／" + r.lic));
-  }
-  box.hidden = !items.length;
-  box.querySelector("ul").replaceChildren(...items);
-}
-
 function showClosed() {
   document.querySelectorAll("body > *").forEach(n => { n.hidden = true; });
   const box = el("main", { class: "closed" },
@@ -353,7 +341,6 @@ function init() {
   if (isClosed()) return showClosed();
   // 頁面一直開著跨過關閉時間：切回來時再檢查一次（結帳中不會突然消失）
   document.addEventListener("visibilitychange", () => { if (!document.hidden && isClosed()) location.reload(); });
-  renderCredits();
   loadCart();
   heroArch();
   pauseOffscreen();
