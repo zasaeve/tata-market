@@ -26,8 +26,6 @@ const FLOWERS = [
       { id: "pink", label: "粉", swatch: "#F2BFAE", price: 120, img: "images/lisianthus-mini.jpg" }] },          // 白 500/20支、粉 600/20支
   { id: "carnation", name: "大康乃馨", en: "Carnation", cat: "主花", meaning: "純真而深刻的愛",
     colors: [{ id: "std", label: "當日色", swatch: "#F3EED8", price: 80, img: "images/carnation.jpg" }] },          // 380/20支
-  { id: "gerbera", name: "小太陽", en: "Mini Gerbera", cat: "主花", meaning: "希望、永遠向前、崇高之美",
-    colors: [{ id: "std", label: "當日色", swatch: "#F7F5EE", price: 60, img: "images/gerbera-white.jpg" }] },          // 300/20支
   { id: "gerbera-daisy", name: "非洲菊", en: "Gerbera", cat: "主花", meaning: "希望、永遠向前",
     colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 35, img: "images/gerbera-white.jpg" },
       { id: "yellow", label: "黃", swatch: "#F5D327", price: 35, img: "images/gerbera-yellow.jpg" },
