@@ -16,7 +16,7 @@ const FLOWERS = [
              { id: "p80", label: "80 元", swatch: "#C7B98F", price: 80, img: null }] },
   // 主花
   { id: "eryngium", name: "海膽紫薊", en: "Eryngium", cat: "主花", meaning: "讚賞",
-    colors: [{ id: "blue", label: "藍紫", swatch: "#6F7FB0", price: 300, img: "images/eryngium.jpg" }] },          // 900/10支
+    colors: [{ id: "blue", label: "藍紫", swatch: "#6F7FB0", price: 250, img: "images/eryngium.jpg" }] },          // 900/10支
   { id: "tulip", name: "白鬱金香", en: "White Tulip", cat: "主花", meaning: "純潔的愛、寬恕、新的開始",
     colors: [{ id: "white", label: "白", swatch: W, price: 180, img: "images/tulip-white.jpg" }] },          // 500/10支
   { id: "tweedia", name: "藍星花", en: "Tweedia", cat: "主花", meaning: "",
