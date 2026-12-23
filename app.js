@@ -27,9 +27,9 @@ const FLOWERS = [
   { id: "carnation", name: "大康乃馨", en: "Carnation", cat: "主花", meaning: "純真而深刻的愛",
     colors: [{ id: "std", label: "當日色", swatch: "#F3EED8", price: 80, img: "images/carnation.jpg" }] },          // 380/20支
   { id: "gerbera-daisy", name: "非洲菊", en: "Gerbera", cat: "主花", meaning: "希望、永遠向前",
-    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 35, img: "images/gerbera-white.jpg" },
-      { id: "yellow", label: "黃", swatch: "#F5D327", price: 35, img: "images/gerbera-yellow.jpg" },
-      { id: "skin", label: "膚", swatch: "#F2C4B0", price: 35, img: "images/gerbera-pink.jpg" }] },          // 120/20支
+    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 80, img: "images/gerbera-white.jpg" },
+      { id: "yellow", label: "黃", swatch: "#F5D327", price: 80, img: "images/gerbera-yellow.jpg" },
+      { id: "skin", label: "膚", swatch: "#F2C4B0", price: 80, img: "images/gerbera-pink.jpg" }] },          // 120/20支
   // 玫瑰
   { id: "redrose", name: "紅玫瑰", en: "Red Rose", cat: "玫瑰", meaning: "愛情、熱情",
     colors: [{ id: "red", label: "紅", swatch: "#C4152B", price: 70, img: "images/rose-red.jpg" }] },          // 300/20支
@@ -78,7 +78,7 @@ const CLOSE_AT = null;
 /* 照著挑：點一下把整組花加進清單，仍以單支價格加總。
  * items 寫「花材 id:顏色 id」和支數；組合裡有花下架時，那一組會自動隱藏。 */
 const COMBOS = [
-  { name: "百元小確幸", items: [["gerbera-daisy:white", 1], ["greenery:green", 1]] },
+  { name: "小確幸", items: [["gerbera-daisy:white", 1], ["greenery:green", 1]] },
   { name: "聖誕紅綠", items: [["redrose:red", 3], ["greenery:green", 1], ["limonium:purple", 1]] },
   { name: "冬日白", items: [["tulip:white", 1], ["lisianthus:white", 1], ["gypsophila:white", 1]] },
 ];
