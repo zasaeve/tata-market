@@ -98,3 +98,7 @@ dialog::backdrop { background: rgba(3, 33, 15, .6); }
 .num, .price .num, .qty output, .nav .pill, .lt, .ln .s, .cartpill .ic span { font-variation-settings: "opsz" 6; }
 .sec { scroll-margin-top: 44px; }
 .cartpill { outline: 1px solid rgba(221, 187, 128, .55); outline-offset: -5px; }
+
+/* 價格：數字放大，「元」用小字 */
+.price .num { font-size: 28px; }
+.price small { font-size: 14px; color: var(--ink); }

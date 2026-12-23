@@ -95,7 +95,7 @@ const cart = new Map();            // "flowerId:colorId" -> qty
 const picked = new Map();          // flowerId -> 目前選的 colorId
 let filter = "全部";
 
-const fmt = n => "NT$ " + n.toLocaleString("zh-TW");
+const fmt = n => n.toLocaleString("zh-TW") + " 元";
 const clampQty = n => (Number.isInteger(n) && n > 0 ? Math.min(n, MAX_QTY) : 0);
 
 function loadCart() {
@@ -189,7 +189,7 @@ function card(f, i) {
       f.meaning ? el("p", { class: "mean" }, el("span", { class: "tag", text: "花語" }), f.meaning) : null,
       f.colors.length > 1 ? tiles : null,
       el("div", { class: "buy" },
-        el("p", { class: "price" }, el("span", { class: "num", text: fmt(c.price) }), el("small", { text: " / " + u })),
+        el("p", { class: "price" }, el("span", { class: "num", text: c.price.toLocaleString("zh-TW") }), el("small", { text: " 元 / " + u })),
         qtyBox)
     )
   );
