@@ -43,12 +43,12 @@ const FLOWERS = [
   { id: "gypsophila", name: "迷你滿天星", en: "Million Stars", cat: "配花", meaning: "純潔、長久的愛",
     colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 100, img: "images/gypsophila.jpg" }] },          // 500/20支，百萬之星
   { id: "silene", name: "小町草", en: "Silene", cat: "配花", meaning: "",
-    colors: [{ id: "pink", label: "粉", swatch: "#E86FC0", price: 80, img: "images/silene.jpg" }] },          // 400/20支
+    colors: [{ id: "pink", label: "粉", swatch: "#F1C9D2", price: 80, img: "images/silene.jpg" }] },          // 400/20支
   { id: "crystal", name: "水晶花", en: "Crystal Flower", cat: "配花", meaning: "",
     colors: [{ id: "white", label: "白", swatch: "#F4F2EE", price: 80, img: "images/crystal-white.jpg" }] },          // 200/10支
   { id: "limonium", name: "卡斯比亞", en: "Caspia", cat: "配花", meaning: "不變的心、不變的誓言、永不褪色的記憶",
     colors: [{ id: "purple", label: "紫", swatch: "#A396D6", price: 80, img: "images/limonium.jpg" }] },          // 100/10支
-  { id: "greenery", name: "大樺木葉", en: "Ruscus", cat: "配花", meaning: "",
+  { id: "greenery", name: "大樺木葉", en: "Ruscus", cat: "配花", meaning: "無條件的守護、默默祝福",
     colors: [{ id: "green", label: "綠", swatch: "#9DBB3C", price: 50, img: "images/ruscus.jpg" }] },          // 假葉 100/10支
   { id: "solidago", name: "麒麟草", en: "Solidago", cat: "配花", meaning: "鼓勵、好運",
     colors: [{ id: "yellow", label: "黃", swatch: "#E5C33B", price: 60, img: "images/solidago.jpg" }] },          // 75/10支
@@ -62,9 +62,9 @@ const REF = {
   "images/cedar.jpg": {},
   "images/rose-red.jpg": { by: "Montanabw", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Red_roses_from_bouquet_2.jpg" },
   "images/tweedia.jpg": { by: "SAplants", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Oxypetalum_coeruleum_1DS-II_8841.jpg" },
-  "images/silene.jpg": { by: "Lincoln Pix", lic: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Silene_armeria_flower_%2807%29.jpg" },
+  "images/silene.jpg": {},
   "images/crystal-white.jpg": { by: "Ettrig", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Goniolimon_tataricum_7.JPG" },
-  "images/ruscus.jpg": { by: "Krzysztof Ziarnek, Kenraiz", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Ruscus_hypophyllum_kz06.jpg" },
+  "images/ruscus.jpg": {},
   "images/solidago.jpg": { by: "Gilles Ayotte", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Solidago_canadensis_15-p.bot-solida.cana-06.jpg" },
   "images/statice-pinkpurple.jpg": { by: "Rameshng", lic: "CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Statice_from_Lalbagh_flower_show_Aug_2013_8073.JPG" },
   "images/chamomile-double.jpg": { by: "阿橋 HQ", lic: "CC BY-SA 2.0", url: "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E7%99%BD%E8%8F%8A-%E9%87%8D%E7%93%A3_Tanacetum_parthenium_%27Flore_Pleno%27_-%E6%B3%A2%E8%98%AD_Krakow_Jagiellonian_University_Botanic_Garden%2C_Poland-_%2836813569525%29.jpg" },
