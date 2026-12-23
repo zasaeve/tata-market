@@ -64,7 +64,7 @@
 ## 聖誕版（2026-12 起）
 
 - 花名與大標題用 `Noto Serif TC`（`fonts/serif-tc.woff2`，已含常見花名用字，固定字重 600），英文與數字用 `Bodoni Moda`。內文仍是 `Chiron GoRound TC`。
-- 首屏背景 `images/hero-xmas.jpg` 改作自 `rose-red.jpg` 的原圖（Montanabw，CC BY-SA 4.0），頁尾要保留來源說明。
+- 首屏背景 `images/hero-pine.jpg` 是攤主自己拍的松枝，不用標來源。舊的 `images/hero-xmas.jpg`（玫瑰）目前沒有使用。
 - 要恢復平常版：把 `index.html` 的首屏與樣式連結還原到 commit `ea0560a` 的寫法，花材資料不用動。
 
 ## 版本號（每次都要做）

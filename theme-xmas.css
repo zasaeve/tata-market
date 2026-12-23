@@ -1,8 +1,8 @@
 /* 聖誕版外觀：疊在 styles.css 上面。節慶結束後，刪掉 index.html 裡載入本檔的那一行與 .xmas 區塊，就會回到平常的樣子。 */
 :root {
   --paper: #F6EFE2; --card: #FFFBF2; --ink: #3A0A10; --muted: #7A5A53; --line: #E2D3BF;
-  --wine: #4B0A13; --deep: #2A050A; --cranberry: #9A1626; --pine: #15382B; --gold: #DDBB80;
-  --sun: #DDBB80; --blush: #EBCFC4; --on-olive: #F9F1E2; --olive-muted: #CDAE9F;
+  --wine: #4B0A13; --deep: #03210F; --cranberry: #9A1626; --pine: #06301C; --night: #03210F; --gold: #DDBB80;
+  --sun: #DDBB80; --blush: #EBCFC4; --on-olive: #F9F1E2; --olive-muted: #B4C2B2;
   --f-latin: "Bodoni Moda", "Noto Serif TC", Georgia, serif;
   --f-serif: "Bodoni Moda", "Noto Serif TC", "Songti TC", "PMingLiU", serif;
   --f-script: "Pinyon Script", "Snell Roundhand", cursive;
@@ -10,14 +10,14 @@
 body { font-optical-sizing: auto; }
 
 /* 導覽 */
-.nav { background: var(--wine); color: var(--on-olive); }
+.nav { background: var(--night); color: var(--on-olive); }
 .brand span { color: var(--gold); font-size: 12px; letter-spacing: .14em; }
 .nav .pill { border: 0; padding: 0; font-size: 16px; font-weight: 500; letter-spacing: .04em; }
 
-/* 首屏：直紋玻璃後的紅玫瑰 */
+/* 首屏：攤主拍的松枝（自然光） */
 .giant { display: none; }
-.hero { min-height: 0; background: var(--deep) url(images/hero-xmas.jpg) 50% 40% / cover no-repeat; color: var(--on-olive); isolation: isolate; }
-.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(42, 5, 10, .86) 0%, rgba(42, 5, 10, .62) 48%, rgba(42, 5, 10, .12) 100%); }
+.hero { min-height: 0; background: var(--deep) url(images/hero-pine.jpg) 60% 50% / cover no-repeat; color: var(--on-olive); isolation: isolate; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(3, 33, 15, .82) 0%, rgba(3, 33, 15, .58) 42%, rgba(3, 33, 15, .06) 78%); }
 .stage { position: relative; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: 48px; padding-block: 64px 72px; }
 .xmas { display: flex; flex-direction: column; align-items: flex-start; }
 .xmas .where { margin: 0; font-size: 15px; font-weight: 700; }
@@ -26,8 +26,8 @@ body { font-optical-sizing: auto; }
 .xmas .lead { margin: 20px 0 30px; font-size: 16px; max-width: 26em; }
 .hero-arch { position: relative; left: auto; bottom: auto; width: min(340px, 100%); transform: none; justify-self: center; }
 .hero-arch::before { inset: -12px; transform: none; border: 1px solid var(--gold); border-radius: 999px 999px 4px 4px; }
-.hero-arch .arch { border: 0; border-radius: 999px 999px 0 0; box-shadow: 0 30px 60px rgba(20, 0, 4, .55); }
-.arch-tag { left: 50%; bottom: -30px; transform: translateX(-50%); background: none; border: 0; padding: 0; color: var(--on-olive); font-weight: 400; font-size: clamp(50px, 5.6vw, 74px); line-height: 1; text-shadow: 0 2px 18px rgba(30, 0, 5, .85), 0 0 4px rgba(30, 0, 5, .6); }
+.hero-arch .arch { border: 0; border-radius: 999px 999px 0 0; box-shadow: 0 30px 60px rgba(2, 20, 9, .5); }
+.arch-tag { left: 50%; bottom: -30px; transform: translateX(-50%); background: none; border: 0; padding: 0; color: var(--on-olive); font-weight: 400; font-size: clamp(50px, 5.6vw, 74px); line-height: 1; text-shadow: 0 2px 16px rgba(2, 26, 12, .95), 0 0 5px rgba(2, 26, 12, .8); }
 .star { position: absolute; width: 34px; height: 34px; background: var(--gold); clip-path: polygon(50% 0, 57% 43%, 100% 50%, 57% 57%, 50% 100%, 43% 57%, 0 50%, 43% 43%); animation: glint 3.6s ease-in-out infinite; }
 .star.a { left: -26px; top: 24%; }
 .star.b { right: -22px; top: 58%; width: 22px; height: 22px; animation-delay: 1.4s; }
@@ -36,8 +36,8 @@ body { font-optical-sizing: auto; }
 .cta i, .cta:hover i { width: auto; height: auto; background: none; color: inherit; transform: none; }
 .cta:hover i { transform: translateX(5px); }
 
-/* 跑馬燈：松綠直紋 */
-.ticker { background: repeating-linear-gradient(90deg, #15382B 0 18px, #113024 18px 36px); color: var(--on-olive); }
+/* 跑馬燈：酒紅直紋 */
+.ticker { background: repeating-linear-gradient(90deg, #7E1320 0 18px, #72101C 18px 36px); color: var(--on-olive); }
 .ticker div { font-size: 17px; font-style: italic; letter-spacing: .02em; padding-block: 10px; }
 
 /* 花材 */
@@ -67,13 +67,13 @@ body { font-optical-sizing: auto; }
 .refbadge { border: 0; border-radius: 0; bottom: 0; font-weight: 400; background: rgba(42, 5, 10, .72); color: var(--on-olive); }
 
 /* 頁尾、試算鈕、清單 */
-.ft { background: repeating-linear-gradient(90deg, #4B0A13 0 22px, #430811 22px 44px); }
-.cartpill { background: var(--wine); border-radius: 4px; box-shadow: 0 10px 26px rgba(42, 5, 10, .4); }
+.ft { background: repeating-linear-gradient(90deg, #03210F 0 22px, #052917 22px 44px); }
+.cartpill { background: var(--night); border-radius: 4px; box-shadow: 0 10px 26px rgba(3, 33, 15, .4); }
 .cartpill .ic { background: none; color: var(--gold); font-size: 24px; }
 .cartpill .ic span { background: var(--on-olive); font-size: 13px; font-weight: 700; }
 .cartpill small { font-size: 12px; font-style: italic; letter-spacing: .02em; color: var(--gold); }
 .cartpill b { font-size: 21px; font-weight: 700; }
-dialog::backdrop { background: rgba(42, 5, 10, .6); }
+dialog::backdrop { background: rgba(3, 33, 15, .6); }
 .sheet .kicker { font-size: 14px; font-style: italic; letter-spacing: 0; }
 .thumb { border: 0; border-radius: 999px 999px 0 0; }
 .btn { border-radius: 0; background: var(--cranberry); }
@@ -85,8 +85,8 @@ dialog::backdrop { background: rgba(42, 5, 10, .6); }
 .closed h1 { font-family: var(--f-serif); font-weight: 600; }
 
 @media (max-width: 760px) {
-  .hero { background-position: 26% 40%; }
-  .hero::before { background: linear-gradient(180deg, rgba(42, 5, 10, .78) 0%, rgba(42, 5, 10, .5) 45%, rgba(42, 5, 10, .28) 100%); }
+  .hero { background-position: 62% 50%; }
+  .hero::before { background: linear-gradient(180deg, rgba(3, 33, 15, .8) 0%, rgba(3, 33, 15, .6) 42%, rgba(3, 33, 15, .1) 70%); }
   .stage { grid-template-columns: 1fr; gap: 40px; padding-block: 30px 62px; }
   .xmas .lead { margin: 12px 0 20px; font-size: 15px; }
   .xmas h1 { margin-top: 8px; font-size: clamp(38px, 11.4vw, 52px); }
