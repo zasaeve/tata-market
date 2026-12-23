@@ -47,7 +47,7 @@ const FLOWERS = [
   { id: "crystal", name: "水晶花", en: "Crystal Flower", cat: "配花", meaning: "",
     colors: [{ id: "white", label: "白", swatch: "#F4F2EE", price: 80, img: "images/crystal-white.jpg" }] },          // 200/10支
   { id: "limonium", name: "卡斯比亞", en: "Caspia", cat: "配花", meaning: "不變的心、不變的誓言、永不褪色的記憶",
-    colors: [{ id: "purple", label: "紫", swatch: "#A396D6", price: 50, img: "images/limonium.jpg" }] },          // 100/10支
+    colors: [{ id: "purple", label: "紫", swatch: "#A396D6", price: 80, img: "images/limonium.jpg" }] },          // 100/10支
   { id: "greenery", name: "大樺木葉", en: "Ruscus", cat: "配花", meaning: "",
     colors: [{ id: "green", label: "綠", swatch: "#9DBB3C", price: 50, img: "images/ruscus.jpg" }] },          // 假葉 100/10支
   { id: "solidago", name: "麒麟草", en: "Solidago", cat: "配花", meaning: "鼓勵、好運",
