@@ -15,12 +15,12 @@ const FLOWERS = [
              { id: "p60", label: "60 元", swatch: "#D9CFB4", price: 60, img: null },
              { id: "p80", label: "80 元", swatch: "#C7B98F", price: 80, img: null }] },
   // 主花
-  { id: "eryngium", name: "薊花", en: "Eryngium", cat: "主花", meaning: "讚賞",
-    colors: [{ id: "std", label: "當日色", swatch: "#6F7FB0", price: 300, img: "images/eryngium.jpg" }] },          // 900/10支
+  { id: "eryngium", name: "海膽紫薊", en: "Eryngium", cat: "主花", meaning: "讚賞",
+    colors: [{ id: "blue", label: "藍紫", swatch: "#6F7FB0", price: 300, img: "images/eryngium.jpg" }] },          // 900/10支
   { id: "tulip", name: "白鬱金香", en: "White Tulip", cat: "主花", meaning: "純潔的愛、寬恕、新的開始",
     colors: [{ id: "white", label: "白", swatch: W, price: 180, img: "images/tulip-white.jpg" }] },          // 500/10支
   { id: "tweedia", name: "藍星花", en: "Tweedia", cat: "主花", meaning: "",
-    colors: [{ id: "blue", label: "藍", swatch: "#8FB4DE", price: 180, img: null }] },          // 500/10支
+    colors: [{ id: "blue", label: "藍", swatch: "#A9CBEA", price: 180, img: "images/tweedia.jpg" }] },          // 500/10支
   { id: "lisianthus", name: "桔梗", en: "Lisianthus", cat: "主花", meaning: "優美、希望",
     colors: [{ id: "white", label: "白", swatch: W, price: 100, img: "images/lisianthus-white.jpg" },
       { id: "pink", label: "粉", swatch: "#F2BFAE", price: 120, img: "images/lisianthus-mini.jpg" }] },          // 白 500/20支、粉 600/20支
@@ -29,41 +29,48 @@ const FLOWERS = [
   { id: "gerbera", name: "小太陽", en: "Mini Gerbera", cat: "主花", meaning: "希望、永遠向前、崇高之美",
     colors: [{ id: "std", label: "當日色", swatch: "#F7F5EE", price: 60, img: "images/gerbera-white.jpg" }] },          // 300/20支
   { id: "gerbera-daisy", name: "非洲菊", en: "Gerbera", cat: "主花", meaning: "希望、永遠向前",
-    colors: [{ id: "std", label: "當日色", swatch: "#F2B4C2", price: 35, img: "images/gerbera-pink.jpg" }] },          // 120/20支
+    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 35, img: "images/gerbera-white.jpg" },
+      { id: "yellow", label: "黃", swatch: "#F5D327", price: 35, img: "images/gerbera-yellow.jpg" },
+      { id: "skin", label: "膚", swatch: "#F2C4B0", price: 35, img: "images/gerbera-pink.jpg" }] },          // 120/20支
   // 玫瑰
   { id: "redrose", name: "紅玫瑰", en: "Red Rose", cat: "玫瑰", meaning: "愛情、熱情",
-    colors: [{ id: "red", label: "紅", swatch: "#E27B80", price: 70, img: null }] },          // 300/20支
+    colors: [{ id: "red", label: "紅", swatch: "#C4152B", price: 70, img: "images/rose-red.jpg" }] },          // 300/20支
   // 配花・葉材
   { id: "cedar", name: "雪松", en: "Cedar", cat: "配花", meaning: "",
     colors: [{ id: "green", label: "綠", swatch: "#8FA58A", price: 200, img: "images/cedar.jpg" }] },          // 340/6支
   { id: "statice", name: "星辰花", en: "Statice", cat: "配花", meaning: "不變的心、永不褪色的記憶",
-    colors: [{ id: "std", label: "當日色", swatch: "#F7F5EE", price: 150, img: "images/statice-white.jpg" }] },          // 200/5支
-  { id: "chamomile", name: "洋甘菊", en: "Chamomile", cat: "配花", meaning: "逆境中的力量、療癒你",
-    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 150, img: "images/chamomile.jpg" }] },          // 200/5支
-  { id: "gypsophila", name: "滿天星", en: "Baby's Breath", cat: "配花", meaning: "純潔、長久的愛",
-    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 100, img: "images/gypsophila.jpg" }] },          // 500/20支
+    colors: [{ id: "pinkpurple", label: "粉紫", swatch: "#C79AD0", price: 150, img: "images/statice-pinkpurple.jpg" }] },          // 200/5支
+  { id: "chamomile", name: "重瓣洋甘菊", en: "Double Chamomile", cat: "配花", meaning: "逆境中的力量、療癒你",
+    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 150, img: "images/chamomile-double.jpg" }] },          // 200/5支
+  { id: "gypsophila", name: "迷你滿天星", en: "Million Stars", cat: "配花", meaning: "純潔、長久的愛",
+    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 100, img: "images/gypsophila.jpg" }] },          // 500/20支，百萬之星
   { id: "silene", name: "小町草", en: "Silene", cat: "配花", meaning: "",
-    colors: [{ id: "std", label: "當日色", swatch: "#E9A9C0", price: 80, img: null }] },          // 400/20支
-  { id: "crystal", name: "水晶", en: "Crystal", cat: "配花", meaning: "",
-    colors: [{ id: "std", label: "當日色", swatch: "#E3E0EE", price: 80, img: null }] },          // 200/10支
+    colors: [{ id: "pink", label: "粉", swatch: "#E86FC0", price: 80, img: "images/silene.jpg" }] },          // 400/20支
+  { id: "crystal", name: "水晶花", en: "Crystal Flower", cat: "配花", meaning: "",
+    colors: [{ id: "white", label: "白", swatch: "#F4F2EE", price: 80, img: "images/crystal-white.jpg" }] },          // 200/10支
   { id: "limonium", name: "卡斯比亞", en: "Caspia", cat: "配花", meaning: "不變的心、不變的誓言、永不褪色的記憶",
     colors: [{ id: "purple", label: "紫", swatch: "#A396D6", price: 50, img: "images/limonium.jpg" }] },          // 100/10支
-  { id: "greenery", name: "假葉", en: "Greenery", cat: "配花", meaning: "",
-    colors: [{ id: "green", label: "綠", swatch: "#7E9A4E", price: 50, img: null }] },          // 100/10支
+  { id: "greenery", name: "大樺木葉", en: "Ruscus", cat: "配花", meaning: "",
+    colors: [{ id: "green", label: "綠", swatch: "#9DBB3C", price: 50, img: "images/ruscus.jpg" }] },          // 假葉 100/10支
   { id: "solidago", name: "麒麟草", en: "Solidago", cat: "配花", meaning: "鼓勵、好運",
-    colors: [{ id: "yellow", label: "黃", swatch: "#E5C33B", price: 40, img: null }] },          // 75/10支
+    colors: [{ id: "yellow", label: "黃", swatch: "#E5C33B", price: 40, img: "images/solidago.jpg" }] },          // 75/10支
 ];
 
 /* 不是現場實拍的照片：頁面會在照片上標「示意圖」。
  * 有 url 的是 Wikimedia Commons 開放授權照片，頁尾會列出作者與授權；{} 是攤主提供的參考照。
  * 換成實拍照時，把這裡那一行刪掉即可。 */
 const REF = {
-  "images/eryngium.jpg": {},
   "images/carnation.jpg": {},
-  "images/gerbera-white.jpg": {},
-  "images/gerbera-pink.jpg": {},
-  "images/statice-white.jpg": {},
   "images/cedar.jpg": {},
+  "images/rose-red.jpg": { by: "Montanabw", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Red_roses_from_bouquet_2.jpg" },
+  "images/tweedia.jpg": { by: "SAplants", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Oxypetalum_coeruleum_1DS-II_8841.jpg" },
+  "images/silene.jpg": { by: "Lincoln Pix", lic: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Silene_armeria_flower_%2807%29.jpg" },
+  "images/crystal-white.jpg": { by: "Ettrig", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Goniolimon_tataricum_7.JPG" },
+  "images/ruscus.jpg": { by: "Krzysztof Ziarnek, Kenraiz", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Ruscus_hypophyllum_kz06.jpg" },
+  "images/solidago.jpg": { by: "Gilles Ayotte", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Solidago_canadensis_15-p.bot-solida.cana-06.jpg" },
+  "images/statice-pinkpurple.jpg": { by: "Rameshng", lic: "CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Statice_from_Lalbagh_flower_show_Aug_2013_8073.JPG" },
+  "images/chamomile-double.jpg": { by: "阿橋 HQ", lic: "CC BY-SA 2.0", url: "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E7%99%BD%E8%8F%8A-%E9%87%8D%E7%93%A3_Tanacetum_parthenium_%27Flore_Pleno%27_-%E6%B3%A2%E8%98%AD_Krakow_Jagiellonian_University_Botanic_Garden%2C_Poland-_%2836813569525%29.jpg" },
+  "images/gerbera-yellow.jpg": { by: "Skyfish42", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Gerbera_Jamesonii_in_Yellow.jpg" },
 };
 
 /* 市集結束後關閉：設定時間（台灣時間）後頁面只顯示「已結束」。null 代表不關閉。
