@@ -29,7 +29,7 @@ const FLOWERS = [
   { id: "gerbera-daisy", name: "非洲菊", en: "Gerbera", cat: "主花", meaning: "希望、永遠向前",
     colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 80, img: "images/gerbera-white.jpg" },
       { id: "yellow", label: "黃", swatch: "#F5D327", price: 80, img: "images/gerbera-yellow.jpg" },
-      { id: "skin", label: "膚", swatch: "#F2C4B0", price: 80, img: "images/gerbera-pink.jpg" }] },          // 120/20支
+      { id: "skin", label: "膚", swatch: "#F3B183", price: 80, img: "images/gerbera-pink.jpg" }] },          // 120/20支
   // 玫瑰
   { id: "redrose", name: "紅玫瑰", en: "Red Rose", cat: "玫瑰", meaning: "愛情、熱情",
     colors: [{ id: "red", label: "紅", swatch: "#C4152B", price: 100, img: "images/rose-red.jpg" }] },          // 300/20支
@@ -37,7 +37,7 @@ const FLOWERS = [
   { id: "cedar", name: "雪松", en: "Cedar", cat: "配花", meaning: "",
     colors: [{ id: "green", label: "綠", swatch: "#8FA58A", price: 200, img: "images/cedar.jpg" }] },          // 340/6支
   { id: "statice", name: "星辰花", en: "Statice", cat: "配花", meaning: "不變的心、永不褪色的記憶",
-    colors: [{ id: "pinkpurple", label: "粉紫", swatch: "#C79AD0", price: 150, img: "images/statice-pinkpurple.jpg" }] },          // 200/5支
+    colors: [{ id: "pinkpurple", label: "粉紫", swatch: "#B455AE", price: 150, img: "images/statice-pinkpurple.jpg" }] },          // 200/5支
   { id: "chamomile", name: "重瓣洋甘菊", en: "Double Chamomile", cat: "配花", meaning: "逆境中的力量、療癒你",
     colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 100, img: "images/chamomile-double.jpg" }] },          // 200/5支
   { id: "gypsophila", name: "迷你滿天星", en: "Million Stars", cat: "配花", meaning: "純潔、長久的愛",
@@ -60,15 +60,8 @@ const FLOWERS = [
 const REF = {
   "images/carnation.jpg": {},
   "images/cedar.jpg": {},
-  "images/rose-red.jpg": { by: "Montanabw", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Red_roses_from_bouquet_2.jpg" },
   "images/tweedia.jpg": { by: "SAplants", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Oxypetalum_coeruleum_1DS-II_8841.jpg" },
-  "images/silene.jpg": {},
-  "images/crystal-white.jpg": { by: "Ettrig", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Goniolimon_tataricum_7.JPG" },
   "images/ruscus.jpg": {},
-  "images/solidago.jpg": { by: "Gilles Ayotte", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Solidago_canadensis_15-p.bot-solida.cana-06.jpg" },
-  "images/statice-pinkpurple.jpg": { by: "Rameshng", lic: "CC BY-SA 3.0", url: "https://commons.wikimedia.org/wiki/File:Statice_from_Lalbagh_flower_show_Aug_2013_8073.JPG" },
-  "images/chamomile-double.jpg": { by: "阿橋 HQ", lic: "CC BY-SA 2.0", url: "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E7%99%BD%E8%8F%8A-%E9%87%8D%E7%93%A3_Tanacetum_parthenium_%27Flore_Pleno%27_-%E6%B3%A2%E8%98%AD_Krakow_Jagiellonian_University_Botanic_Garden%2C_Poland-_%2836813569525%29.jpg" },
-  "images/gerbera-yellow.jpg": { by: "Skyfish42", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Gerbera_Jamesonii_in_Yellow.jpg" },
 };
 
 /* 市集結束後關閉：設定時間（台灣時間）後頁面只顯示「已結束」。null 代表不關閉。
