@@ -11,10 +11,10 @@
 <meta name="description" content="沓沓日花 Chichi's flower｜2026 台南水交社聖誕市集 單支花材零售價目，挑選後即時試算總價。">
 <title>沓沓日花｜水交社聖誕市集花材價目</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="fonts.css?v=e5ca3e03">
-<link rel="stylesheet" href="styles.css?v=e5ca3e03">
-<link rel="stylesheet" href="theme-xmas.css?v=e5ca3e03">
-<script src="app.js?v=e5ca3e03" defer></script>
+<link rel="stylesheet" href="fonts.css?v=1f1ec559">
+<link rel="stylesheet" href="styles.css?v=1f1ec559">
+<link rel="stylesheet" href="theme-xmas.css?v=1f1ec559">
+<script src="app.js?v=1f1ec559" defer></script>
 </head>
 <body>
 <header class="nav">
@@ -44,14 +44,18 @@
 
 <main class="wrap sec" id="menu">
   <div class="sec-h">
-    <div>
-      <span class="kicker">FLOWERS BY THE STEM</span>
-      <h2>今天的花材，一支一支挑。</h2>
-    </div>
-    <nav class="tabs" aria-label="花材分類" id="filters"></nav>
+    <h2>今天的花材，一支一支挑。</h2>
+    <p class="howto">按「＋」加數量，右下角自動算總價，拿給攤主看就能結帳。</p>
   </div>
-  <p class="howto">點選顏色、按「＋」加數量，右下角會自動算好總價。挑好後把清單拿給攤主看就可以結帳。</p>
+  <nav class="tabs" aria-label="花材分類" id="filters"></nav>
+  <div>
+  <section class="combos" id="combos" aria-labelledby="combosT" hidden>
+    <h2 id="combosT">不知道怎麼搭？照著挑</h2>
+    <p>單支計價，加入後可以再增減。</p>
+    <ul></ul>
+  </section>
   <ul class="grid" id="grid" aria-live="polite"></ul>
+  </div>
   <p class="fine">價格為單支零售價，花材依當日到貨為準，若與現場標示不同，以現場標示為準。<br>付款方式：現金、LINE Pay。本頁只在你的手機上試算，不會收集或傳送任何個人資料。</p>
 </main>
 

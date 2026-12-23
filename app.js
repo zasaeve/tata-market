@@ -75,6 +75,14 @@ const REF = {
  * 例：const CLOSE_AT = Date.parse("2026-12-20T19:00:00+08:00"); */
 const CLOSE_AT = null;
 
+/* 照著挑：點一下把整組花加進清單，仍以單支價格加總。
+ * items 寫「花材 id:顏色 id」和支數；組合裡有花下架時，那一組會自動隱藏。 */
+const COMBOS = [
+  { name: "百元小確幸", items: [["gerbera-daisy:white", 1], ["greenery:green", 1]] },
+  { name: "聖誕紅綠", items: [["redrose:red", 3], ["greenery:green", 1], ["limonium:purple", 1]] },
+  { name: "冬日白", items: [["tulip:white", 1], ["lisianthus:white", 1], ["gypsophila:white", 1]] },
+];
+
 const CATS = ["全部", "主花", "玫瑰", "配花"];
 const MAX_QTY = 99;
 const STORE_KEY = "tata-market-cart-v1";
@@ -137,8 +145,44 @@ function renderFilters() {
   if (!used.includes(filter)) filter = "全部";
   box.replaceChildren(...used.map(c => el("button", {
     type: "button", class: "pill", "aria-pressed": String(c === filter),
-    on: { click: () => { filter = c; renderFilters(); renderGrid(); } }
-  }, CAT_EN[c] + " ", el("span", { class: "zh", text: c }))));
+    on: { click: () => { filter = c; renderFilters(); renderCombos(); renderGrid(); backToTop(); } }
+  }, el("span", { class: "zh", text: c }))));
+}
+
+/* 換分類時，若已經往下滑，回到花材開頭（分類列固定在上方） */
+function backToTop() {
+  const bar = document.getElementById("filters");
+  const start = document.getElementById("combos").parentElement;
+  const y = start.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - document.querySelector(".nav").offsetHeight;
+  if (window.scrollY > y) window.scrollTo({ top: y, behavior: "auto" });
+}
+
+/* ---------- 照著挑 ---------- */
+function addCombo(items, btn) {
+  for (const [k, n] of items) cart.set(k, clampQty((cart.get(k) || 0) + n));
+  saveCart(); renderGrid(); renderTotals(true);
+  btn.textContent = "已加入";
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => { btn.textContent = "整組加入"; }, 1600);
+}
+function renderCombos() {
+  const box = document.getElementById("combos");
+  const list = COMBOS.filter(b => b.items.every(([k]) => byKey.has(k)));
+  box.hidden = filter !== "全部" || !list.length;
+  if (box.hidden) return;
+  box.querySelector("ul").replaceChildren(...list.map(b => {
+    const its = b.items.map(([k, n]) => ({ ...byKey.get(k), n }));
+    const sum = its.reduce((t, x) => t + x.c.price * x.n, 0);
+    const btn = el("button", { type: "button", class: "combo-add", "aria-label": "整組加入：" + b.name, text: "整組加入" });
+    btn.addEventListener("click", () => addCombo(b.items, btn));
+    return el("li", { class: "combo" },
+      el("div", { class: "combo-pics", "aria-hidden": "true" }, ...its.map(x => el("div", { class: "thumb" }, photo(x.f, x.c)))),
+      el("div", { class: "combo-t" },
+        el("h3", { text: b.name }),
+        el("p", { text: its.map(x => (x.f.colors.length > 1 ? x.c.label : "") + x.f.name + " " + x.n).join("、") })),
+      el("b", { class: "num combo-p", text: fmt(sum) }),
+      btn);
+  }));
 }
 
 /* ---------- 卡片 ---------- */
@@ -314,6 +358,7 @@ function init() {
   heroArch();
   pauseOffscreen();
   renderFilters();
+  renderCombos();
   renderGrid();
   renderTotals(false);
   const dlg = document.getElementById("list");

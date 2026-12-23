@@ -32,6 +32,11 @@
 - 行尾註解寫進價，例如 `// 350/20支`。不知道就寫 `// 進價待補`。
 - 下架或售完：把整筆資料刪掉，`images/` 裡沒用到的照片也一起刪掉，`REF` 裡對應的那一行也要刪。
 
+## 照著挑（app.js 的 COMBOS）
+
+- 三組建議搭配，`items` 寫 `"花材 id:顏色 id"` 和支數，價格自動用單支價加總，沒有組合優惠。
+- 組合裡有任何一種花下架，那一組會自動隱藏。
+
 ## 照片
 
 - 裁成直式 3:4，高 900px，存成 JPEG（品質約 80），**一定要去除 EXIF／GPS 等中繼資料**。
@@ -63,7 +68,7 @@
 
 ## 聖誕版（2026-12 起）
 
-- **全站只用兩套字**：中文 `Noto Serif TC`（`fonts/serif-tc-500.woff2`、`serif-tc-700.woff2`，已含常見花名用字）、英文與數字 `Bodoni Moda`。不要再加其他字型、手寫體或斜體。新花名缺字時，用 npm 套件 `@fontsource-variable/noto-serif-tc` 重做這兩個子集，並更新 `fonts.css` 的 `unicode-range`。
+- **全站只用兩套字**：中文 `Noto Serif TC`（`fonts/serif-tc-500-v2.woff2`、`serif-tc-700-v2.woff2`，已含常見花名用字）、英文與數字 `Bodoni Moda`。不要再加其他字型、手寫體或斜體。新花名缺字時，用 npm 套件 `@fontsource-variable/noto-serif-tc` 重做這兩個子集（檔名版本號要加一，避免手機用到舊檔），並更新 `fonts.css` 的 `unicode-range`。
 - 主色是綠色（`theme-xmas.css` 最上面的變數）。
 - 首屏背景 `images/hero-pine.jpg` 是攤主自己拍的松枝，不用標來源。舊的 `images/hero-xmas.jpg`（玫瑰）目前沒有使用。
 - 要恢復平常版：把 `index.html` 的首屏與樣式連結還原到 commit `ea0560a` 的寫法，花材資料不用動。
