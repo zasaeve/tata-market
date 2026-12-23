@@ -11,6 +11,7 @@
 |---|---|
 | `app.js` | 最上面的 `FLOWERS` 是全部花材資料。`REF` 是要標「示意圖」的照片。`CLOSE_AT` 是網站關閉時間 |
 | `styles.css` | 外觀 |
+| `theme-xmas.css` | 聖誕版外觀，疊在 `styles.css` 上面 |
 | `fonts.css`、`fonts/` | 自架字型子集，只含網站用到的字 |
 | `images/` | 花材照片 |
 | `index.html` | 頁面骨架與安全設定（CSP） |
@@ -60,9 +61,15 @@
    `@font-face{font-family:'Chiron GoRound TC';font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/chiron-N.woff2) format('woff2');unicode-range:U+xxxx, U+yyyy}`
 5. 如果環境不能連外網，就跳過這一步，並告訴攤主「新字會先用系統字顯示」。
 
+## 聖誕版（2026-12 起）
+
+- 花名與大標題用 `Noto Serif TC`（`fonts/serif-tc.woff2`，已含常見花名用字，固定字重 600），英文與數字用 `Bodoni Moda`。內文仍是 `Chiron GoRound TC`。
+- 首屏背景 `images/hero-xmas.jpg` 改作自 `rose-red.jpg` 的原圖（Montanabw，CC BY-SA 4.0），頁尾要保留來源說明。
+- 要恢復平常版：把 `index.html` 的首屏與樣式連結還原到 commit `ea0560a` 的寫法，花材資料不用動。
+
 ## 版本號（每次都要做）
 
-改過 `app.js`、`styles.css`、`fonts.css` 任何一個，都要把 `index.html` 裡這三個檔名後面的 `?v=` 換成新的版本號，例如三個檔案內容 sha1 的前 8 碼。否則客人的手機會繼續用舊檔。
+改過 `app.js`、`styles.css`、`theme-xmas.css`、`fonts.css` 任何一個，都要把 `index.html` 裡這四個檔名後面的 `?v=` 換成新的版本號，例如四個檔案內容 sha1 的前 8 碼。否則客人的手機會繼續用舊檔。
 
 ## 安全規則（不要破壞）
 
