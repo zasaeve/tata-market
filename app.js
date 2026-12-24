@@ -37,7 +37,7 @@ const FLOWERS = [
   { id: "cedar", name: "雪松", en: "Cedar", cat: "配花", meaning: "",
     colors: [{ id: "green", label: "綠", swatch: "#8FA58A", price: 200, img: "images/cedar.jpg" }] },          // 340/6支
   { id: "woollybush", name: "羊毛松", en: "Woolly Bush", cat: "配花", meaning: "",
-    colors: [{ id: "green", label: "綠", swatch: "#7F9A4A", price: 120, img: "images/woolly-bush.jpg" }] },          // 300/10支
+    colors: [{ id: "green", label: "綠", swatch: "#7F9A4A", price: 180, img: "images/woolly-bush.jpg" }] },          // 300/10支
   { id: "statice", name: "星辰花", en: "Statice", cat: "配花", meaning: "不變的心、永不褪色的記憶",
     colors: [{ id: "pinkpurple", label: "粉紫", swatch: "#B455AE", price: 150, img: "images/statice-pinkpurple.jpg" }] },          // 200/5支
   { id: "chamomile", name: "重瓣洋甘菊", en: "Double Chamomile", cat: "配花", meaning: "逆境中的力量、療癒你",
