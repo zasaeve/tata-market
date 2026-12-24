@@ -25,7 +25,7 @@ const FLOWERS = [
     colors: [{ id: "white", label: "白", swatch: W, price: 100, img: "images/lisianthus-white.jpg" },
       { id: "pink", label: "粉", swatch: "#F2BFAE", price: 120, img: "images/lisianthus-mini.jpg" }] },          // 白 500/20支、粉 600/20支
   { id: "carnation", name: "大康乃馨", en: "Carnation", cat: "主花", meaning: "純真而深刻的愛",
-    colors: [{ id: "std", label: "當日色", swatch: "#F3EED8", price: 100, img: "images/carnation.jpg" }] },          // 380/20支
+    colors: [{ id: "std", label: "白粉", swatch: "#F6DCE2", price: 100, img: "images/carnation.jpg" }] },          // 380/20支
   { id: "gerbera-daisy", name: "非洲菊", en: "Gerbera", cat: "主花", meaning: "希望、永遠向前",
     colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 80, img: "images/gerbera-white.jpg" },
       { id: "yellow", label: "黃", swatch: "#F5D327", price: 80, img: "images/gerbera-yellow.jpg" },
@@ -36,6 +36,8 @@ const FLOWERS = [
   // 配花・葉材
   { id: "cedar", name: "雪松", en: "Cedar", cat: "配花", meaning: "",
     colors: [{ id: "green", label: "綠", swatch: "#8FA58A", price: 200, img: "images/cedar.jpg" }] },          // 340/6支
+  { id: "woollybush", name: "羊毛松", en: "Woolly Bush", cat: "配花", meaning: "",
+    colors: [{ id: "green", label: "綠", swatch: "#7F9A4A", price: 120, img: "images/woolly-bush.jpg" }] },          // 300/10支
   { id: "statice", name: "星辰花", en: "Statice", cat: "配花", meaning: "不變的心、永不褪色的記憶",
     colors: [{ id: "pinkpurple", label: "粉紫", swatch: "#B455AE", price: 150, img: "images/statice-pinkpurple.jpg" }] },          // 200/5支
   { id: "chamomile", name: "重瓣洋甘菊", en: "Double Chamomile", cat: "配花", meaning: "逆境中的力量、療癒你",
@@ -58,10 +60,6 @@ const FLOWERS = [
  * 有 url 的是 Wikimedia Commons 開放授權照片，頁尾會列出作者與授權；{} 是攤主提供的參考照。
  * 換成實拍照時，把這裡那一行刪掉即可。 */
 const REF = {
-  "images/carnation.jpg": {},
-  "images/cedar.jpg": {},
-  "images/tweedia.jpg": { by: "SAplants", lic: "CC BY-SA 4.0", url: "https://commons.wikimedia.org/wiki/File:Oxypetalum_coeruleum_1DS-II_8841.jpg" },
-  "images/ruscus.jpg": {},
 };
 
 /* 市集結束後關閉：設定時間（台灣時間）後頁面只顯示「已結束」。null 代表不關閉。
