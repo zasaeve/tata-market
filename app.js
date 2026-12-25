@@ -41,7 +41,7 @@ const FLOWERS = [
   { id: "pingpong", name: "乒乓菊", en: "Ping Pong Mum", cat: "主花", meaning: "圓滿、純真",
     colors: [{ id: "pink", label: "粉", swatch: "#F2C6D2", price: 100, img: "images/pingpong-white.jpg" }] },          // 200/10支
   { id: "dahlia", name: "大理花", en: "Dahlia", cat: "主花", meaning: "優雅、華麗",
-    colors: [{ id: "std", label: "黃橘", swatch: "#F5B921", price: 100, img: "images/dahlia.jpg" }] },          // 100/5支
+    colors: [{ id: "std", label: "黃橘", swatch: "#F5B921", price: 180, img: "images/dahlia.jpg" }] },          // 100/5支
   // 玫瑰
   { id: "pinkrose", name: "粉玫瑰", en: "Pink Rose", cat: "玫瑰", meaning: "感謝、優雅",
     colors: [{ id: "pink", label: "粉", swatch: "#F3B9C0", price: 100, img: "images/rose-pink.jpg" }] },          // 180/20支
