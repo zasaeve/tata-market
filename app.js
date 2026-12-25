@@ -35,11 +35,13 @@ const FLOWERS = [
   { id: "scabiosa", name: "松蟲草", en: "Scabiosa", cat: "主花", meaning: "愛、純粹、體貼",
     colors: [{ id: "std", label: "當日色", swatch: "#6E1F2A", price: 80, img: "images/scabiosa.jpg" }] },          // 50/10支（與小菊買一送一共 100）
   { id: "gerbera-curly", name: "捲捲太陽", en: "Curly Gerbera", cat: "主花", meaning: "希望、永遠向前",
-    colors: [{ id: "std", label: "當日色", swatch: "#F0A35E", price: 80, img: null }] },          // 150/10支
+    colors: [{ id: "std", label: "當日色", swatch: "#F0A35E", price: 100, img: null }] },          // 150/10支
   { id: "thistle-mini", name: "迷你薊花", en: "Mini Eryngium", cat: "主花", meaning: "讚賞",
     colors: [{ id: "std", label: "當日色", swatch: "#7C8BB8", price: 100, img: null }] },          // 200/10支
+  { id: "pingpong", name: "乒乓菊", en: "Ping Pong Mum", cat: "主花", meaning: "高潔、長壽、吉祥",
+    colors: [{ id: "pink", label: "粉", swatch: "#F2C6D2", price: 100, img: "images/pingpong-white.jpg" }] },          // 200/10支
   { id: "dahlia", name: "大理花", en: "Dahlia", cat: "主花", meaning: "優雅、華麗",
-    colors: [{ id: "std", label: "當日色", swatch: "#B5475C", price: 120, img: null }] },          // 100/5支
+    colors: [{ id: "std", label: "當日色", swatch: "#B5475C", price: 100, img: null }] },          // 100/5支
   // 玫瑰
   { id: "pinkrose", name: "粉玫瑰", en: "Pink Rose", cat: "玫瑰", meaning: "感謝、優雅",
     colors: [{ id: "pink", label: "粉", swatch: "#F3B9C0", price: 100, img: "images/rose-pink.jpg" }] },          // 180/20支
@@ -85,6 +87,7 @@ const FLOWERS = [
  * 有 url 的是 Wikimedia Commons 開放授權照片，頁尾會列出作者與授權；{} 是攤主提供的參考照。
  * 換成實拍照時，把這裡那一行刪掉即可。 */
 const REF = {
+  "images/pingpong-white.jpg": {},
   "images/scabiosa.jpg": {},
   "images/dianthus-green.jpg": {},
 };
