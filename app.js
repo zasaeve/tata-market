@@ -32,9 +32,21 @@ const FLOWERS = [
     colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 80, img: "images/gerbera-white.jpg" },
       { id: "yellow", label: "黃", swatch: "#F5D327", price: 80, img: "images/gerbera-yellow.jpg" },
       { id: "skin", label: "膚", swatch: "#F3B183", price: 80, img: "images/gerbera-pink.jpg" }] },          // 120/20支
+  { id: "scabiosa", name: "松蟲草", en: "Scabiosa", cat: "主花", meaning: "愛、純粹、體貼",
+    colors: [{ id: "std", label: "當日色", swatch: "#6E1F2A", price: 80, img: "images/scabiosa.jpg" }] },          // 50/10支（與小菊買一送一共 100）
+  { id: "gerbera-curly", name: "捲捲太陽", en: "Curly Gerbera", cat: "主花", meaning: "希望、永遠向前",
+    colors: [{ id: "std", label: "當日色", swatch: "#F0A35E", price: 80, img: null }] },          // 150/10支
+  { id: "thistle-mini", name: "迷你薊花", en: "Mini Eryngium", cat: "主花", meaning: "讚賞",
+    colors: [{ id: "std", label: "當日色", swatch: "#7C8BB8", price: 100, img: null }] },          // 200/10支
+  { id: "dahlia", name: "大理花", en: "Dahlia", cat: "主花", meaning: "優雅、華麗",
+    colors: [{ id: "std", label: "當日色", swatch: "#B5475C", price: 120, img: null }] },          // 100/5支
   // 玫瑰
   { id: "pinkrose", name: "粉玫瑰", en: "Pink Rose", cat: "玫瑰", meaning: "感謝、優雅",
     colors: [{ id: "pink", label: "粉", swatch: "#F3B9C0", price: 100, img: "images/rose-pink.jpg" }] },          // 180/20支
+  { id: "lilac-rose", name: "淡紫玫瑰", en: "Lilac Rose", cat: "玫瑰", meaning: "氣品、尊敬",
+    colors: [{ id: "std", label: "淡紫", swatch: "#CDB6DC", price: 120, img: null }] },          // 300/10支
+  { id: "pinkrose-select", name: "精選粉玫瑰", en: "Select Pink Rose", cat: "玫瑰", meaning: "感謝、優雅",
+    colors: [{ id: "std", label: "粉", swatch: "#EFA9B8", price: 300, img: null }] },          // 300/3支
   // 配花・葉材
   { id: "cedar", name: "雪松", en: "Cedar", cat: "配花", meaning: "",
     colors: [{ id: "green", label: "綠", swatch: "#8FA58A", price: 200, img: "images/cedar.jpg" }] },          // 340/6支
@@ -57,6 +69,14 @@ const FLOWERS = [
     colors: [{ id: "yellow", label: "黃白", swatch: "#F3D322", price: 100, img: "images/chamomile-snowball.jpg" }] },          // 450/15支
   { id: "dianthus-white", name: "深山櫻", en: "Dianthus", cat: "配花", meaning: "",
     colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 60, img: "images/dianthus-white.jpg" }] },          // 120/10支（支數推估）
+  { id: "spraymum", name: "小菊", en: "Spray Mum", cat: "配花", meaning: "高潔、好心情、元氣",
+    colors: [{ id: "std", label: "當日色", swatch: "#C58DBE", price: 60, img: "images/spraymum.jpg" }] },          // 50/10支（與松蟲草買一送一共 100）
+  { id: "gomphrena", name: "千日紅", en: "Gomphrena", cat: "配花", meaning: "不變的愛、永遠的愛",
+    colors: [{ id: "std", label: "當日色", swatch: "#B03A78", price: 60, img: null }] },          // 100/10支
+  { id: "sea-lavender", name: "情人草", en: "Sea Lavender", cat: "配花", meaning: "",
+    colors: [{ id: "std", label: "當日色", swatch: "#B7A8D6", price: 100, img: null }] },          // 250/10支
+  { id: "dianthus-green", name: "綠石竹", en: "Green Dianthus", cat: "配花", meaning: "愛、熱情、欣賞",
+    colors: [{ id: "std", label: "綠", swatch: "#9BC25A", price: 180, img: "images/dianthus-green.jpg" }] },          // 300/5支
   { id: "solidago", name: "麒麟草", en: "Solidago", cat: "配花", meaning: "鼓勵、好運",
     colors: [{ id: "yellow", label: "黃", swatch: "#E5C33B", price: 60, img: "images/solidago.jpg" }] },          // 75/10支
 ];
@@ -65,6 +85,8 @@ const FLOWERS = [
  * 有 url 的是 Wikimedia Commons 開放授權照片，頁尾會列出作者與授權；{} 是攤主提供的參考照。
  * 換成實拍照時，把這裡那一行刪掉即可。 */
 const REF = {
+  "images/scabiosa.jpg": {},
+  "images/dianthus-green.jpg": {},
 };
 
 /* 市集結束後關閉：設定時間（台灣時間）後頁面只顯示「已結束」。null 代表不關閉。
