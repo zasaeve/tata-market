@@ -21,12 +21,12 @@ const FLOWERS = [
     colors: [{ id: "white", label: "白", swatch: W, price: 180, img: "images/tulip-white.jpg" }] },          // 500/10支
   { id: "tweedia", name: "藍星花", en: "Tweedia", cat: "主花", meaning: "",
     colors: [{ id: "blue", label: "藍", swatch: "#A9CBEA", price: 180, img: "images/tweedia.jpg" }] },          // 500/10支
-  { id: "lisianthus", name: "桔梗", en: "Lisianthus", cat: "主花", meaning: "優美、希望",
-    colors: [{ id: "white", label: "白", swatch: W, price: 100, img: "images/lisianthus-white.jpg" },
-      { id: "pink", label: "粉", swatch: "#F2BFAE", price: 120, img: "images/lisianthus-apricot.jpg" },
-      { id: "purple", label: "紫", swatch: "#8B5BD0", price: 100, img: "images/lisianthus-purple.jpg" },
-      { id: "red", label: "紅", swatch: "#A3174A", price: 100, img: "images/lisianthus-red.jpg" },
-      { id: "bicolor", label: "白紫", swatch: "#6A3FB0", price: 100, img: "images/lisianthus-bicolor.jpg" }] },          // 白 500/20支、粉 600/20支、紅 200/10支、白紫 200/10支
+  { id: "lisianthus", name: "桔梗", en: "Lisianthus", cat: "主花", meaning: "優美、希望", unit: "花朵",
+    colors: [{ id: "white", label: "白", swatch: W, price: 40, img: "images/lisianthus-white.jpg" },
+      { id: "pink", label: "粉", swatch: "#F2BFAE", price: 40, img: "images/lisianthus-apricot.jpg" },
+      { id: "purple", label: "紫", swatch: "#8B5BD0", price: 40, img: "images/lisianthus-purple.jpg" },
+      { id: "red", label: "紅", swatch: "#A3174A", price: 40, img: "images/lisianthus-red.jpg" },
+      { id: "bicolor", label: "白紫", swatch: "#6A3FB0", price: 40, img: "images/lisianthus-bicolor.jpg" }] },          // 白 500/20支、粉 600/20支、紅 200/10支、白紫 200/10支
   { id: "astrantia", name: "大星芹", en: "Astrantia", cat: "主花", meaning: "力量、守護、優雅",
     colors: [{ id: "white", label: "白綠", swatch: "#DDE5CF", price: 180, img: "images/astrantia.jpg" }] },          // 500/把，支數待確認
   { id: "carnation", name: "大康乃馨", en: "Carnation", cat: "主花", meaning: "純真而深刻的愛",
@@ -207,7 +207,7 @@ function renderCombos() {
       el("div", { class: "combo-pics", "aria-hidden": "true" }, ...its.map(x => el("div", { class: "thumb" }, photo(x.f, x.c)))),
       el("div", { class: "combo-t" },
         el("h3", { text: b.name }),
-        el("p", { text: its.map(x => (x.f.colors.length > 1 ? x.c.label : "") + x.f.name + " " + x.n).join("、") })),
+        el("p", { text: its.map(x => (x.f.colors.length > 1 ? x.c.label : "") + x.f.name + " " + x.n + (x.f.unit ? " " + x.f.unit : "")).join("、") })),
       el("b", { class: "num combo-p", text: fmt(sum) }),
       btn);
   }));
