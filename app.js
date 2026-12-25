@@ -57,8 +57,8 @@ const FLOWERS = [
     colors: [{ id: "purple", label: "紫", swatch: "#A396D6", price: 80, img: "images/limonium.jpg" }] },          // 100/10支
   { id: "greenery", name: "大樺木葉", en: "Ruscus", cat: "配花", meaning: "無條件的守護、默默祝福",
     colors: [{ id: "green", label: "綠", swatch: "#9DBB3C", price: 50, img: "images/ruscus.jpg" }] },          // 假葉 100/10支
-  { id: "spraymum", name: "法國小菊", en: "Button Mum", cat: "配花", meaning: "高潔、好心情、元氣",
-    colors: [{ id: "yellow", label: "黃白", swatch: "#F3D322", price: 60, img: "images/spraymum-yellow.jpg" }] },          // 120/10支
+  { id: "chamomile-snowball", name: "雪球洋甘菊", en: "Snowball Chamomile", cat: "配花", meaning: "逆境中的力量、療癒你",
+    colors: [{ id: "yellow", label: "黃白", swatch: "#F3D322", price: 100, img: "images/chamomile-snowball.jpg" }] },          // 450/15支
   { id: "dianthus-white", name: "深山櫻", en: "Dianthus", cat: "配花", meaning: "",
     colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 60, img: "images/dianthus-white.jpg" }] },          // 120/10支（支數推估）
   { id: "solidago", name: "麒麟草", en: "Solidago", cat: "配花", meaning: "鼓勵、好運",
