@@ -46,12 +46,6 @@ const FLOWERS = [
   { id: "dahlia", name: "大理花", en: "Dahlia", cat: "主花", meaning: "優雅、華麗",
     colors: [{ id: "std", label: "黃橘", swatch: "#F5B921", price: 180, img: "images/dahlia.jpg" }] },          // 100/5支
   // 玫瑰
-  { id: "pinkrose", name: "粉玫瑰", en: "Pink Rose", cat: "玫瑰", meaning: "感謝、優雅",
-    colors: [{ id: "pink", label: "粉", swatch: "#F3B9C0", price: 100, img: "images/rose-pink.jpg" }] },          // 180/20支
-  { id: "lilac-rose", name: "淡紫玫瑰", en: "Lilac Rose", cat: "玫瑰", meaning: "氣品、尊敬",
-    colors: [{ id: "std", label: "淡紫", swatch: "#E6D3D6", price: 120, img: "images/rose-lilac.jpg" }] },          // 300/10支
-  { id: "pinkrose-select", name: "精選粉玫瑰", en: "Select Pink Rose", cat: "玫瑰", meaning: "感謝、優雅",
-    colors: [{ id: "std", label: "粉", swatch: "#F2BFA6", price: 300, img: "images/rose-pink-select.jpg" }] },          // 300/3支
   // 配花・葉材
   { id: "cedar", name: "雪松", en: "Cedar", cat: "配花", meaning: "",
     colors: [{ id: "green", label: "綠", swatch: "#8FA58A", price: 200, img: "images/cedar.jpg" }] },          // 340/6支
