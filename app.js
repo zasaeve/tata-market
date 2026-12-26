@@ -27,8 +27,10 @@ const FLOWERS = [
       { id: "purple", label: "紫", swatch: "#8B5BD0", price: 40, img: "images/lisianthus-purple.jpg" },
       { id: "red", label: "紅", swatch: "#A3174A", price: 40, img: "images/lisianthus-red.jpg" },
       { id: "bicolor", label: "白紫", swatch: "#6A3FB0", price: 40, img: "images/lisianthus-bicolor.jpg" }] },          // 白 500/20支、粉 600/20支、紅 200/10支、白紫 200/10支
-  { id: "astrantia", name: "白鳥", en: "Astrantia", cat: "主花", meaning: "力量、守護、優雅",
-    colors: [{ id: "white", label: "白綠", swatch: "#DDE5CF", price: 100, img: "images/astrantia.jpg" }] },          // 170/10支
+  { id: "astrantia", name: "白芨", en: "Astrantia", cat: "主花", meaning: "力量、守護、優雅",
+    colors: [{ id: "white", label: "白", swatch: "#DDE5CF", price: 100, img: "images/astrantia.jpg" }] },          // 460/10支（白、粉各一把）
+  { id: "serissa", name: "白鳥", en: "Serissa", cat: "配花", meaning: "",
+    colors: [{ id: "green", label: "綠", swatch: "#5C7350", price: 60, img: "images/serissa.jpg" }] },          // 170/10支
   { id: "carnation", name: "大康乃馨", en: "Carnation", cat: "主花", meaning: "純真而深刻的愛",
     colors: [{ id: "std", label: "白粉", swatch: "#F6DCE2", price: 100, img: "images/carnation.jpg" }] },          // 380/20支
   { id: "gerbera-daisy", name: "非洲菊", en: "Gerbera", cat: "主花", meaning: "希望、永遠向前",
