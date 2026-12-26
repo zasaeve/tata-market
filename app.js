@@ -27,8 +27,8 @@ const FLOWERS = [
       { id: "purple", label: "紫", swatch: "#8B5BD0", price: 40, img: "images/lisianthus-purple.jpg" },
       { id: "red", label: "紅", swatch: "#A3174A", price: 40, img: "images/lisianthus-red.jpg" },
       { id: "bicolor", label: "白紫", swatch: "#6A3FB0", price: 40, img: "images/lisianthus-bicolor.jpg" }] },          // 白 500/20支、粉 600/20支、紅 200/10支、白紫 200/10支
-  { id: "astrantia", name: "大星芹", en: "Astrantia", cat: "主花", meaning: "力量、守護、優雅",
-    colors: [{ id: "white", label: "白綠", swatch: "#DDE5CF", price: 180, img: "images/astrantia.jpg" }] },          // 500/把，支數待確認
+  { id: "astrantia", name: "白鳥", en: "Astrantia", cat: "主花", meaning: "力量、守護、優雅",
+    colors: [{ id: "white", label: "白綠", swatch: "#DDE5CF", price: 100, img: "images/astrantia.jpg" }] },          // 170/10支
   { id: "carnation", name: "大康乃馨", en: "Carnation", cat: "主花", meaning: "純真而深刻的愛",
     colors: [{ id: "std", label: "白粉", swatch: "#F6DCE2", price: 100, img: "images/carnation.jpg" }] },          // 380/20支
   { id: "gerbera-daisy", name: "非洲菊", en: "Gerbera", cat: "主花", meaning: "希望、永遠向前",
@@ -37,12 +37,10 @@ const FLOWERS = [
       { id: "skin", label: "膚", swatch: "#F3B183", price: 80, img: "images/gerbera-pink.jpg" }] },          // 120/20支
   { id: "scabiosa", name: "松蟲草", en: "Scabiosa", cat: "主花", meaning: "愛、純粹、體貼",
     colors: [{ id: "std", label: "當日色", swatch: "#6E1F2A", price: 80, img: "images/scabiosa.jpg" }] },          // 50/10支（與小菊買一送一共 100）
-  { id: "gerbera-curly", name: "捲捲太陽", en: "Curly Gerbera", cat: "主花", meaning: "希望、永遠向前",
-    colors: [{ id: "std", label: "黃", swatch: "#F0D01E", price: 100, img: "images/gerbera-curly.jpg" }] },          // 150/10支
   { id: "thistle-mini", name: "迷你薊花", en: "Mini Eryngium", cat: "主花", meaning: "讚賞",
-    colors: [{ id: "std", label: "當日色", swatch: "#7C8BB8", price: 100, img: null }] },          // 200/10支
+    colors: [{ id: "std", label: "當日色", swatch: "#7C8BB8", price: 250, img: null }] },          // 200/10支
   { id: "pingpong", name: "乒乓菊", en: "Ping Pong Mum", cat: "主花", meaning: "圓滿、純真",
-    colors: [{ id: "pink", label: "粉", swatch: "#F2C6D2", price: 100, img: "images/pingpong-white.jpg" }] },          // 200/10支
+    colors: [{ id: "pink", label: "粉", swatch: "#F2C6D2", price: 80, img: "images/pingpong-white.jpg" }] },          // 200/10支
   { id: "dahlia", name: "大理花", en: "Dahlia", cat: "主花", meaning: "優雅、華麗",
     colors: [{ id: "std", label: "黃橘", swatch: "#F5B921", price: 180, img: "images/dahlia.jpg" }] },          // 100/5支
   // 玫瑰
@@ -60,8 +58,8 @@ const FLOWERS = [
   { id: "statice", name: "星辰花", en: "Statice", cat: "配花", meaning: "不變的心、永不褪色的記憶",
     colors: [{ id: "pinkpurple", label: "粉紫", swatch: "#B455AE", price: 150, img: "images/statice-pinkpurple.jpg" },
       { id: "pinkwhite", label: "粉白", swatch: "#DE8DB8", price: 150, img: "images/statice-pinkwhite.jpg" }] },          // 粉紫 200/5支、粉白 460/10支
-  { id: "gypsophila", name: "迷你滿天星", en: "Million Stars", cat: "配花", meaning: "純潔、長久的愛",
-    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 100, img: "images/gypsophila.jpg" }] },          // 500/20支，百萬之星
+  { id: "gypsophila", name: "滿天星", en: "Baby's Breath", cat: "配花", meaning: "純潔、長久的愛",
+    colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 80, img: "images/gypsophila.jpg" }] },          // 500/20支，百萬之星
   { id: "silene", name: "小町草", en: "Silene", cat: "配花", meaning: "",
     colors: [{ id: "pink", label: "粉", swatch: "#F1C9D2", price: 80, img: "images/silene.jpg" }] },          // 400/20支
   { id: "crystal", name: "水晶花", en: "Crystal Flower", cat: "配花", meaning: "",
@@ -69,9 +67,7 @@ const FLOWERS = [
   { id: "limonium", name: "卡斯比亞", en: "Caspia", cat: "配花", meaning: "不變的心、不變的誓言、永不褪色的記憶",
     colors: [{ id: "purple", label: "紫", swatch: "#A396D6", price: 80, img: "images/limonium.jpg" }] },          // 100/10支
   { id: "greenery", name: "大樺木葉", en: "Ruscus", cat: "配花", meaning: "無條件的守護、默默祝福",
-    colors: [{ id: "green", label: "綠", swatch: "#9DBB3C", price: 50, img: "images/ruscus.jpg" }] },          // 假葉 100/10支
-  { id: "chamomile-snowball", name: "雪球洋甘菊", en: "Snowball Chamomile", cat: "配花", meaning: "逆境中的力量、療癒你",
-    colors: [{ id: "yellow", label: "黃白", swatch: "#F3D322", price: 100, img: "images/chamomile-snowball.jpg" }] },          // 450/15支
+    colors: [{ id: "green", label: "綠", swatch: "#9DBB3C", price: 60, img: "images/ruscus.jpg" }] },          // 假葉 100/10支
   { id: "dianthus-white", name: "深山櫻", en: "Dianthus", cat: "配花", meaning: "",
     colors: [{ id: "white", label: "白", swatch: "#F7F5EE", price: 60, img: "images/dianthus-white.jpg" }] },          // 120/10支（支數推估）
   { id: "spraymum", name: "小菊", en: "Spray Mum", cat: "配花", meaning: "高潔、好心情、元氣",
@@ -79,13 +75,13 @@ const FLOWERS = [
   { id: "gomphrena", name: "千日紅", en: "Gomphrena", cat: "配花", meaning: "不變的愛、永遠的愛",
     colors: [{ id: "std", label: "桃紅", swatch: "#C9285F", price: 60, img: "images/gomphrena.jpg" }] },          // 100/10支
   { id: "sea-lavender", name: "情人草", en: "Sea Lavender", cat: "配花", meaning: "",
-    colors: [{ id: "std", label: "紫", swatch: "#B48CC8", price: 100, img: "images/sea-lavender.jpg" }] },          // 250/10支
+    colors: [{ id: "std", label: "紫", swatch: "#B48CC8", price: 80, img: "images/sea-lavender.jpg" }] },          // 250/10支
   { id: "dianthus-green", name: "綠石竹", en: "Green Dianthus", cat: "配花", meaning: "愛、熱情、欣賞",
-    colors: [{ id: "std", label: "綠", swatch: "#9BC25A", price: 180, img: "images/dianthus-green.jpg" }] },          // 300/5支
+    colors: [{ id: "std", label: "綠", swatch: "#9BC25A", price: 100, img: "images/dianthus-green.jpg" }] },          // 300/10支
   { id: "craspedia", name: "金杖球", en: "Craspedia", cat: "配花", meaning: "",
     colors: [{ id: "yellow", label: "黃", swatch: "#D9B80F", price: 60, img: "images/craspedia.jpg" }] },          // 120/2把，支數待確認
   { id: "setaria", name: "狗尾草", en: "Foxtail", cat: "配花", meaning: "",
-    colors: [{ id: "green", label: "綠", swatch: "#7C9A45", price: 60, img: "images/setaria.jpg" }] },          // 100/把，支數待確認
+    colors: [{ id: "green", label: "綠", swatch: "#7C9A45", price: 60, img: "images/setaria.jpg" }] },          // 100/10支
   { id: "solidago", name: "麒麟草", en: "Solidago", cat: "配花", meaning: "鼓勵、好運",
     colors: [{ id: "yellow", label: "黃", swatch: "#E5C33B", price: 60, img: "images/solidago.jpg" }] },          // 75/10支
 ];
